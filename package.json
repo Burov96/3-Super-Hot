@@ -1,0 +1,26 @@
+{
+  "name": "3superhot",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev",
+    "build": "npm run lint && vite build",
+    "deploy": "gh-pages -d dist",
+    "lint": "eslint .",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@pixi/devtools": "^2.0.1",
+    "pixi.js": "^8.8.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "eslint": "^9.21.0",
+    "eslint-config-prettier": "^10.1.2",
+    "eslint-plugin-prettier": "^5.2.6",
+    "gh-pages": "^6.3.0",
+    "prettier": "^3.5.3",
+    "vite": "^6.2.0"
+  }
+}
